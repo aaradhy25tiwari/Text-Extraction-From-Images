@@ -7,7 +7,6 @@ Project that Extracts text from images
 + IPython
 + pytesseract
 + Pillow
-+ OpenCV
 
 - Download or clone the repository
 
